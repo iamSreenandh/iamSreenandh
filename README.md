@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Flutter mobile apps using Flutter Frame Work  <br>👯 I’m looking to collaborate on open-source Flutter projects  <br>🤝 I’m looking for help with advanced app architecture and performance optimization  <br>🌱 I’m currently learning Clean Architecture and Riverpod in Flutter  <br>💬 Ask me about Flutter, Dart, and mobile UI development  <br>⚡ Fun fact: I love building smooth and beautiful Flutter user interfaces
+🔭 I’m currently working on Flutter mobile apps using Flutter Frame Work  <br>👯 I’m looking to collaborate on open-source Flutter projects  <br>🤝 I’m looking for help with advanced app architecture and performance optimization  <br>🌱 I’m currently learning Clean Architecture and Bloc in Flutter  <br>💬 Ask me about Flutter, Dart, and mobile UI development  <br>⚡ Fun fact: I love building smooth and beautiful Flutter user interfaces
 
 
 ## 🌐 Socials:
